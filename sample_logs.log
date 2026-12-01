@@ -1,0 +1,9 @@
+Nov 05 10:12:01 prod-node-01 systemd[1]: Started OpenBSD Secure Shell server.
+Nov 05 10:14:02 prod-node-01 kubelet[1420]: I1105 10:14:02.114201 1420 kubelet.go:1920] Successfully pulled image "nginx:1.27-alpine"
+Nov 05 10:14:05 prod-node-01 sshd[4821]: Failed password for invalid user admin from 185.220.101.45 port 54321 ssh2
+Nov 05 10:14:07 prod-node-01 sshd[4821]: Failed password for root from 185.220.101.45 port 54324 ssh2
+Nov 05 10:15:10 prod-node-01 kube-apiserver[982]: E1105 10:15:10.443122 982 authentication.go:63] "Unable to authenticate the request" err="[invalid bearer token, Forbidden]"
+Nov 05 10:16:00 prod-node-01 kernel: [ 4120.192831] Out of memory: Killed process 8812 (java) total-vm:4192832kB, anon-rss:2048192kB
+Nov 05 10:16:05 prod-node-01 kubelet[1420]: E1105 10:16:05.001923 1420 pod_workers.go:1298] "Error syncing pod, skipping" err="failed to \"StartContainer\" for \"payment-api\" with CrashLoopBackOff"
+Nov 05 10:17:22 prod-node-01 sudo[5012]: www-data : command not allowed ; TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/bin/bash
+Nov 05 10:18:00 prod-node-01 cron[1102]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
