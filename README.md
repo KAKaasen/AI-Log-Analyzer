@@ -1,14 +1,8 @@
-\# AI Log Analyzer
+# AI Log Analyzer
 
+A local security and infrastructure log triage tool built with **Python**, **Ollama** (`llama3.2`), and **Streamlit**. It filters suspicious Linux and Kubernetes log lines locally, sends only flagged events to a local LLM, and presents plain-English explanations, severity ratings, and remediation steps in a browser dashboard.
 
-
-A local security and infrastructure log triage tool built with \*\*Python\*\*, \*\*Ollama\*\* (`llama3.2`), and \*\*Streamlit\*\*. It filters suspicious Linux and Kubernetes log lines locally, sends only flagged events to a local LLM, and presents plain-English explanations, severity ratings, and remediation steps in a browser dashboard.
-
-
-
-\## Architecture
-
-
+## Architecture
 
 ```text
 
@@ -139,33 +133,6 @@ Next Steps: Add structured JSON/Kubernetes audit log parsing, expand Kubernetes 
 
 
 
-\#### Detailed Explanation of the `README.md`
-
-\* \*\*Header \& Summary:\*\* States what the tool does and which stack powers it upfront so anyone landing on your GitHub repo immediately understands the value.
-
-\* \*\*ASCII Architecture Diagram:\*\* Shows the three-stage data pipeline (`parser.py` $\\rightarrow$ `analyzer.py` $\\rightarrow$ `app.py`), making your design decisions visual without needing external image files yet.
-
-\* \*\*Key Features \& Project Structure:\*\* Maps every file in your folder to its responsibility so you—or a reviewer—can navigate the repo quickly.
-
-\* \*\*Setup \& Usage:\*\* Documents the exact Windows commands (`venv\\Scripts\\activate`, `python ...`, `streamlit run app.py`) needed to reproduce your setup.
-
-\* \*\*Limitations \& Next Steps:\*\* Explicitly notes regex and LLM caveats while setting up your upcoming Kubernetes upgrades.
 
 
-
-\---
-
-
-
-\### Step 2: Add a `.gitignore` File (Important Before Pushing!)
-
-
-
-Right now you have a `venv/` folder containing thousands of installed library files. You should \*\*not\*\* upload `venv/` to GitHub. Create a `.gitignore` file so Git ignores virtual environments and cache files:
-
-
-
-```cmd
-
-notepad .gitignore
 
